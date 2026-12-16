@@ -1,0 +1,87 @@
+
+{
+  "Announcement": "Willkommen bei ASIORA — Eleganz in jedem Detail",
+  "Navigation": {
+    "home": "Startseite",
+    "collection": "Kollektion",
+    "newArrivals": "Neuheiten",
+    "about": "Über uns"
+  },
+  "Hero": {
+    "eyebrow": "Die neue Kollektion",
+    "title": "Eleganz ist eine Haltung.",
+    "description": "Zeitloser Schmuck für Ihren individuellen Stil.",
+    "button": "Kollektion entdecken",
+    "est": "ASIORA — Gegründet 2026",
+    "tagline": "Zeitlos. Elegant. Ganz Ihr Stil."
+  },
+  "Categories": {
+    "eyebrow": "Die Welt von ASIORA",
+    "title": "Entdecken Sie Ihren Stil",
+    "description": "Sorgfältig ausgewählter Schmuck für jeden Anlass.",
+    "necklaces": "Halsketten",
+    "bracelets": "Armbänder",
+    "earrings": "Ohrringe",
+    "subtitle": "Elegante Details für jeden Tag",
+    "explore": "Kollektion entdecken"
+  },
+  "Products": {
+    "eyebrow": "Für Sie ausgewählt",
+    "title": "Unsere Kollektion",
+    "description": "Zeitlose Schönheit, moderne Eleganz.",
+    "label": "ASIORA Auswahl",
+    "viewAll": "Alle Produkte ansehen",
+    "items": {
+      "classicNecklace": "Klassische Halskette",
+      "elegantBracelet": "Elegantes Armband",
+      "classicEarrings": "Klassische Ohrringe",
+      "timelessJewelry": "Zeitloser Schmuck"
+    },
+    "collection": "Schmuckkollektion"
+  },
+  "Story": {
+    "eyebrow": "Die Philosophie von ASIORA",
+    "title": "Schönheit liegt in den Details.",
+    "description": "Eine Welt sorgfältig ausgewählten Schmucks, inspiriert von Selbstbewusstsein, Individualität und zeitloser Eleganz.",
+    "link": "Die Welt von ASIORA entdecken"
+  },
+  "Footer": {
+    "tagline": "Luxus ist ein Gefühl, kein Trend.",
+    "about": "Über uns",
+    "collection": "Kollektion",
+    "contact": "Kontakt",
+    "copyright": "© 2026 ASIORA. Alle Rechte vorbehalten."
+  },
+    "ProductPage": {
+    "notFound": "Produkt nicht gefunden.",
+    "back": "Zurück zum Shop",
+    "description": "Zeitloser und eleganter Schmuck, der Ihren Alltag und besondere Momente stilvoll ergänzt.",
+    "color": "Farbe auswählen",
+    "gold": "Gold",
+    "silver": "Silber",
+    "quantity": "Menge",
+    "decrease": "Menge verringern",
+    "increase": "Menge erhöhen",
+    "addToCart": "In den Warenkorb",
+    "added": "Das Produkt wurde erfolgreich in den Warenkorb gelegt.",
+    "material": "Material",
+    "materialValue": "316L Edelstahl",
+    "shipping": "Versand nach Deutschland und in europäische Länder",
+    "returns": "Rückgabe gemäß den Rückgabebedingungen des Shops möglich"
+  },
+  "CollectionPage": {
+    "notFound": "Kollektion nicht gefunden.",
+    "eyebrow": "ASIORA Kollektion",
+    "description": "Zeitloser und eleganter Schmuck für Ihren persönlichen Stil.",
+    "productsTitle": "Produkte dieser Kollektion",
+    "productCount": "Produkte",
+    "comingSoon": "Produkte dieser Kollektion folgen in Kürze.",
+    "items": {
+      "necklaces": "Halsketten",
+      "bracelets": "Armbänder",
+      "earrings": "Ohrringe",
+      "rings": "Ringe",
+      "sets": "Schmucksets"
+    }
+  }
+}
