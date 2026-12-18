@@ -39,3 +39,17 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local database and sensitive files
+*.db
+*.sqlite
+*.sqlite3
+
+# Dependencies and build output
+node_modules/
+.next/
