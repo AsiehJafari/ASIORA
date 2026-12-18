@@ -22,6 +22,9 @@
     "necklaces": "Necklaces",
     "bracelets": "Bracelets",
     "earrings": "Earrings",
+    "rings": "Rings",
+    "sets": "Jewelry Sets",
+    "anklets": "Anklets",
     "subtitle": "Elegant details for every day",
     "explore": "Explore Collection"
   },
@@ -52,36 +55,106 @@
     "contact": "Contact",
     "copyright": "© 2026 ASIORA. All rights reserved."
   },
-   "ProductPage": {
-    "notFound": "Produkt nicht gefunden.",
-    "back": "Zurück zum Shop",
-    "description": "Zeitloser und eleganter Schmuck, der Ihren Alltag und besondere Momente stilvoll ergänzt.",
-    "color": "Farbe auswählen",
-    "gold": "Gold",
-    "silver": "Silber",
-    "quantity": "Menge",
-    "decrease": "Menge verringern",
-    "increase": "Menge erhöhen",
-    "addToCart": "In den Warenkorb",
-    "added": "Das Produkt wurde erfolgreich in den Warenkorb gelegt.",
-    "material": "Material",
-    "materialValue": "316L Edelstahl",
-    "shipping": "Versand nach Deutschland und in europäische Länder",
-    "returns": "Rückgabe gemäß den Rückgabebedingungen des Shops möglich"
-  },
+  
+"ProductPage": {
+  "notFound": "Product not found.",
+  "back": "Back to Shop",
+  "description": "Timeless and elegant jewelry that adds style to everyday life and special moments.",
+  "color": "Choose a color",
+  "gold": "Gold",
+  "silver": "Silver",
+  "quantity": "Quantity",
+  "decrease": "Decrease quantity",
+  "increase": "Increase quantity",
+  "addToCart": "Add to Cart",
+  "added": "The product was successfully added to your cart.",
+  "material": "Material",
+  "materialValue": "316L Stainless Steel",
+  "shipping": "Shipping to Germany and other European countries",
+  "returns": "Returns are possible according to the store's return policy.",
+  "stockAvailable": "In stock",
+  "outOfStock": "Currently unavailable"
+},
+
   "CollectionPage": {
-    "notFound": "Kollektion nicht gefunden.",
-    "eyebrow": "ASIORA Kollektion",
-    "description": "Zeitloser und eleganter Schmuck für Ihren persönlichen Stil.",
-    "productsTitle": "Produkte dieser Kollektion",
-    "productCount": "Produkte",
-    "comingSoon": "Produkte dieser Kollektion folgen in Kürze.",
+    "notFound": "Collection not found.",
+    "eyebrow": "ASIORA Collection",
+    "description": "Timeless and elegant jewelry for your personal style.",
+    "productsTitle": "Products in This Collection",
+    "productSingular": "Product",
+    "productCount": "Products",
+    "comingSoon": "Products in this collection are coming soon.",
     "items": {
-      "necklaces": "Halsketten",
-      "bracelets": "Armbänder",
-      "earrings": "Ohrringe",
-      "rings": "Ringe",
-      "sets": "Schmucksets"
+      "necklaces": "Necklaces",
+      "bracelets": "Bracelets",
+      "earrings": "Earrings",
+      "rings": "Rings",
+      "sets": "Jewelry Sets",
+      "anklets": "Anklets"
     }
-  }
+  },
+  "HomeBenefits": {
+    "qualityTitle": "Lasting Quality",
+    "qualityText": "High-quality, skin-friendly materials",
+    "shippingTitle": "European Shipping",
+    "shippingText": "Fast delivery to Germany and Europe",
+    "returnsTitle": "Easy Returns",
+    "returnsText": "According to our return policy",
+    "giftTitle": "Elegant Packaging",
+    "giftText": "Perfect for gifting"
+ },
+
+"CartPage": {
+  "title": "Your Shopping Bag",
+  "empty": "Your shopping bag is currently empty.",
+  "continueShopping": "Continue Shopping",
+  "loading": "Loading your shopping bag...",
+  "error": "Could not load your shopping bag.",
+  "color": "Color",
+  "gold": "Gold",
+  "silver": "Silver",
+  "quantity": "Quantity",
+  "remove": "Remove",
+  "summary": "Order Summary",
+  "subtotal": "Subtotal",
+  "total": "Total",
+  "shippingNote": "Shipping costs are calculated at checkout.",
+  "checkout": "Proceed to Checkout",
+  "emptyDescription": "Discover jewelry pieces that complement your personal style.",
+"benefitQuality": "Timeless Design",
+"benefitShipping": "European Shipping",
+"benefitReturns": "Easy Returns",
+"shipping": "Shipping",
+"freeShipping": "Free",
+"freeShippingMessage": "Your order qualifies for free shipping!",
+"shippingThresholdMessage": "Shipping is free on orders of €50 or more."
+},
+
+"CheckoutPage": {
+  "title": "Checkout",
+  "intro": "Almost there. Please enter your contact and shipping details.",
+  "contact": "Contact Information",
+  "email": "Email Address",
+  "phone": "Phone Number",
+  "shippingAddress": "Shipping Address",
+  "firstName": "First Name",
+  "lastName": "Last Name",
+  "street": "Street and House Number",
+  "postalCode": "Postal Code",
+  "city": "City",
+  "country": "Country",
+  "payment": "Payment Method",
+  "paymentNote": "Secure payment processing will be available soon.",
+  "summary": "Order Summary",
+  "summaryNote": "Your products and shipping costs will be shown before payment.",
+  "secureNote": "Your information is processed securely.",
+  "placeOrder": "Place Order",
+  "paymentComingSoon": "Payment will be available soon.",
+  "gold": "Gold",
+"silver": "Silver",
+"houseNumber": "House Number"
+}
+
+
+
 }

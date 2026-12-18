@@ -1,66 +1,57 @@
 
-'use client';
-
-'use client';
-
-import {useParams} from 'next/navigation';
-import {useLocale, useTranslations} from 'next-intl';
+import {getTranslations} from 'next-intl/server';
 import {Link} from '../../../../i18n/routing';
+import {prisma} from '../../../lib/prisma';
+
 const collections = {
   necklaces: {
-    image: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=900',
-    products: ['classicNecklace']
+    image: '/images/products/necklaces/necklace-01.png'
   },
   bracelets: {
-    image: 'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=900',
-    products: ['elegantBracelet']
+    image: '/images/products/bracelets/bracelet-01.png'
   },
   earrings: {
-    image: 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=900',
-    products: ['classicEarrings']
+    image: '/images/products/earrings/earring-01.png'
   },
   rings: {
-    image: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=900',
-    products: []
+    image: '/images/products/rings/ring-01.png'
+  },
+  anklets: {
+    image: '/images/products/anklets/anklet-01.png'
   },
   sets: {
-    image: 'https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=900',
-    products: ['timelessJewelry']
+    image:
+      'https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=1200'
   }
 };
 
-const products = {
-  classicNecklace: {
-    price: 89,
-    image: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=700'
-  },
-  elegantBracelet: {
-    price: 39,
-    image: 'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=700'
-  },
-  classicEarrings: {
-    price: 49,
-    image: 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=700'
-  },
-  timelessJewelry: {
-    price: 69,
-    image: 'https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=700'
-  }
-};
+const validLocales = ['de', 'fa', 'en'] as const;
+
+type Locale = (typeof validLocales)[number];
 
 type CollectionKey = keyof typeof collections;
-type ProductKey = keyof typeof products;
 
-export default function CollectionPage() {
-  const params = useParams<{slug: string}>();
-  const slug = params.slug as CollectionKey;
+export default async function CollectionPage({
+  params
+}: {
+  params: Promise<{slug: string; locale: string}>;
+}) {
+  const {slug, locale: requestedLocale} = await params;
 
-  const t = useTranslations();
-  const locale = useLocale();
+  const locale: Locale = validLocales.includes(
+    requestedLocale as Locale
+  )
+    ? (requestedLocale as Locale)
+    : 'de';
 
-  const collection = collections[slug];
+  const t = await getTranslations({locale});
 
-  if (!collection) {
+  const isValidCollection = Object.prototype.hasOwnProperty.call(
+    collections,
+    slug
+  );
+
+  if (!isValidCollection) {
     return (
       <main className="collection-page">
         <h1>{t('CollectionPage.notFound')}</h1>
@@ -69,19 +60,50 @@ export default function CollectionPage() {
     );
   }
 
-  const formatPrice = (price: number) =>
+  const collectionKey = slug as CollectionKey;
+  const collection = collections[collectionKey];
+
+  const collectionProducts = await prisma.product.findMany({
+    where: {
+      collection: collectionKey,
+      isActive: true
+    },
+    include: {
+      translations: {
+        where: {
+          locale
+        },
+        take: 1
+      },
+      images: {
+        orderBy: {
+          sortOrder: 'asc'
+        },
+        take: 1
+      }
+    }
+  });
+
+  const formatPrice = (price: number | string) =>
     new Intl.NumberFormat(locale, {
       style: 'currency',
       currency: 'EUR'
-    }).format(price);
+    }).format(Number(price));
 
   return (
     <main className="collection-page">
       <section className="collection-hero">
         <img src={collection.image} alt="" />
+
         <div>
-          <p className="eyebrow">{t('CollectionPage.eyebrow')}</p>
-          <h1>{t(`CollectionPage.items.${slug}`)}</h1>
+          <p className="eyebrow">
+            {t('CollectionPage.eyebrow')}
+          </p>
+
+          <h1>
+            {t(`CollectionPage.items.${collectionKey}`)}
+          </h1>
+
           <p>{t('CollectionPage.description')}</p>
         </div>
       </section>
@@ -89,48 +111,55 @@ export default function CollectionPage() {
       <section className="collection-products section">
         <div className="section-heading">
           <h2>{t('CollectionPage.productsTitle')}</h2>
+
           <p>
-            {collection.products.length}{' '}
-            {t('CollectionPage.productCount')}
+            {collectionProducts.length}{' '}
+            {collectionProducts.length === 1
+              ? t('CollectionPage.productSingular')
+              : t('CollectionPage.productCount')}
           </p>
         </div>
 
-        {collection.products.length === 0 ? (
-          <p className="empty-collection">
-            {t('CollectionPage.comingSoon')}
-          </p>
-        ) : (
-          <div className="product-grid">
-            {collection.products.map((key) => {
-              const product = products[key as ProductKey];
+        <div className="product-grid">
+          {collectionProducts.map((product) => {
+            const productName =
+              product.translations[0]?.name ?? product.sku;
 
-              return (
-                <Link
-                  href={`/products/${key}`}
-                  className="product-card product-card-link"
-                  key={key}
-                >
-                  <div className="product-image">
-                    <img src={product.image} alt={t(`Products.items.${key}`)} />
-                    <span className="product-label">
-                      {t('Products.label')}
-                    </span>
-                  </div>
+            const productImage =
+              product.images[0]?.url ?? product.image;
 
-                  <p className="product-category">
-                    {t(`CollectionPage.items.${slug}`)}
-                  </p>
+            return (
+              <Link
+                href={`/products/${product.id}`}
+                className="product-card product-card-link"
+                key={product.id}
+              >
+                <div className="product-image">
+                  <img
+                    src={productImage}
+                    alt={productName}
+                    loading="lazy"
+                    decoding="async"
+                  />
 
-                  <h3>{t(`Products.items.${key}`)}</h3>
+                  <span className="product-label">
+                    {t('Products.label')}
+                  </span>
+                </div>
 
-                  <p className="product-price">
-                    {formatPrice(product.price)}
-                  </p>
-                </Link>
-              );
-            })}
-          </div>
-        )}
+                <p className="product-category">
+                  {t(`CollectionPage.items.${collectionKey}`)}
+                </p>
+
+                <h3>{productName}</h3>
+
+                <p className="product-price">
+                  {formatPrice(product.price.toString())}
+                </p>
+              </Link>
+            );
+          })}
+        </div>
       </section>
     </main>
   );

@@ -22,6 +22,9 @@
     "necklaces": "Halsketten",
     "bracelets": "Armbänder",
     "earrings": "Ohrringe",
+    "rings": "Ringe",
+    "sets": "Schmucksets",
+    "anklets": "Fußkettchen",
     "subtitle": "Elegante Details für jeden Tag",
     "explore": "Kollektion entdecken"
   },
@@ -52,7 +55,7 @@
     "contact": "Kontakt",
     "copyright": "© 2026 ASIORA. Alle Rechte vorbehalten."
   },
-    "ProductPage": {
+  "ProductPage": {
     "notFound": "Produkt nicht gefunden.",
     "back": "Zurück zum Shop",
     "description": "Zeitloser und eleganter Schmuck, der Ihren Alltag und besondere Momente stilvoll ergänzt.",
@@ -67,13 +70,16 @@
     "material": "Material",
     "materialValue": "316L Edelstahl",
     "shipping": "Versand nach Deutschland und in europäische Länder",
-    "returns": "Rückgabe gemäß den Rückgabebedingungen des Shops möglich"
+"returns": "Rückgabe gemäß den Rückgabebedingungen des Shops möglich",
+"stockAvailable": "auf Lager",
+"outOfStock": "Derzeit nicht verfügbar"
   },
   "CollectionPage": {
     "notFound": "Kollektion nicht gefunden.",
     "eyebrow": "ASIORA Kollektion",
     "description": "Zeitloser und eleganter Schmuck für Ihren persönlichen Stil.",
     "productsTitle": "Produkte dieser Kollektion",
+    "productSingular": "Produkt",
     "productCount": "Produkte",
     "comingSoon": "Produkte dieser Kollektion folgen in Kürze.",
     "items": {
@@ -81,7 +87,75 @@
       "bracelets": "Armbänder",
       "earrings": "Ohrringe",
       "rings": "Ringe",
-      "sets": "Schmucksets"
+      "sets": "Schmucksets",
+      "anklets": "Fußkettchen"
     }
-  }
+  },
+  "HomeBenefits": {
+    "qualityTitle": "Langlebige Qualität",
+    "qualityText": "Hochwertige und hautfreundliche Materialien",
+    "shippingTitle": "Versand in Europa",
+    "shippingText": "Schneller Versand nach Deutschland und Europa",
+    "returnsTitle": "Einfache Rückgabe",
+    "returnsText": "Gemäß den Rückgabebedingungen",
+    "giftTitle": "Elegante Verpackung",
+    "giftText": "Ideal zum Verschenken"
+  },
+"CartPage": {
+  "title": "Ihr Warenkorb",
+  "empty": "Ihr Warenkorb ist noch leer.",
+  "continueShopping": "Weiter einkaufen",
+  "loading": "Warenkorb wird geladen...",
+  "error": "Der Warenkorb konnte nicht geladen werden.",
+  "color": "Farbe",
+  "gold": "Gold",
+  "silver": "Silber",
+  "quantity": "Menge",
+  "remove": "Entfernen",
+  "summary": "Bestellübersicht",
+  "subtotal": "Zwischensumme",
+  "total": "Gesamtsumme",
+  "shippingNote": "Versandkosten werden beim Checkout berechnet.",
+"checkout": "Zur Kasse",
+  "emptyDescription": "Entdecken Sie Schmuckstücke, die Ihren persönlichen Stil unterstreichen.",
+"benefitQuality": "Zeitloses Design",
+"benefitShipping": "Versand in Europa",
+"benefitReturns": "Einfache Rückgabe",
+"shipping": "Versandkosten",
+"freeShipping": "Kostenlos",
+"freeShippingMessage": "Sie erhalten kostenlosen Versand!",
+"shippingThresholdMessage": "Ab 50 € Bestellwert ist der Versand kostenlos."
+
+
+
+},
+
+
+"CheckoutPage": {
+  "title": "Kasse",
+  "intro": "Fast geschafft. Bitte geben Sie Ihre Versand- und Kontaktdaten ein.",
+  "contact": "Kontaktinformationen",
+  "email": "E-Mail-Adresse",
+  "phone": "Telefonnummer",
+  "shippingAddress": "Lieferadresse",
+  "firstName": "Vorname",
+  "lastName": "Nachname",
+  "street": "Straße und Hausnummer",
+  "postalCode": "Postleitzahl",
+  "city": "Stadt",
+  "country": "Land",
+  "payment": "Zahlungsmethode",
+  "paymentNote": "Die sichere Zahlungsabwicklung wird in Kürze verfügbar sein.",
+  "summary": "Bestellübersicht",
+  "summaryNote": "Ihre Produkte und Versandkosten werden vor der Zahlung angezeigt.",
+  "secureNote": "Ihre Daten werden sicher verarbeitet.",
+  "placeOrder": "Jetzt bestellen",
+  "paymentComingSoon": "Zahlung wird bald verfügbar sein.",
+  "gold": "Gold",
+"silver": "Silber",
+"houseNumber": "Hausnummer"
+}
+
+
+
 }

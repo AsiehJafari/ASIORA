@@ -942,3 +942,1838 @@ html[dir="rtl"] .product-card {
     aspect-ratio: 1 / 1;
   }
 }
+
+/* ASIORA Collection Page */
+
+.collection-page {
+  background: #f7f4ee;
+  color: #24211d;
+  min-height: 100vh;
+  padding-bottom: 100px;
+}
+
+.collection-page .collection-hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  min-height: 520px;
+  background: #eee8dd;
+  overflow: hidden;
+}
+
+.collection-page .collection-hero img {
+  display: block;
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.collection-page .collection-hero > div {
+  padding: 60px 10%;
+}
+
+.collection-page .eyebrow {
+  color: #b3935b;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.collection-page .collection-hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5vw, 64px);
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0 0 22px;
+}
+
+.collection-page .collection-hero p:last-child {
+  color: #777067;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.collection-page .collection-products {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 90px 40px 30px;
+}
+
+.collection-page .section-heading {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.collection-page .section-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 400;
+  margin-bottom: 14px;
+}
+
+.collection-page .section-heading p {
+  color: #8a8175;
+  font-size: 14px;
+}
+
+.collection-page .product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 42px 24px;
+}
+
+.collection-page .product-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  min-width: 0;
+  transition: transform 0.3s ease;
+}
+
+.collection-page .product-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .collection-page .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .collection-page .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px 12px;
+  }
+}
+
+.collection-page .product-image {
+  position: relative;
+  overflow: hidden;
+  background: #eee8dd;
+  aspect-ratio: 3 / 4;
+}
+
+.collection-page .product-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.collection-page .product-card:hover .product-image img {
+  transform: scale(1.05);
+}
+
+.collection-page .product-category {
+  color: #aa8c59;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin: 20px 0 10px;
+}
+
+.collection-page .product-card h3 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+  margin: 0 0 12px;
+}
+
+.collection-page .product-price {
+  font-size: 15px;
+  color: #39342e;
+}
+
+.collection-page .product-label {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: #f7f4ee;
+  color: #39342e;
+  padding: 9px 13px;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.collection-page .empty-collection {
+  text-align: center;
+  color: #81786c;
+  padding: 60px 20px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .collection-page .collection-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .collection-page .collection-hero img {
+    height: 360px;
+  }
+
+  .collection-page .collection-hero > div {
+    padding: 42px 25px 50px;
+  }
+
+  .collection-page .collection-products {
+    padding: 65px 20px 20px;
+  }
+
+  .collection-page .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 14px;
+  }
+
+  .collection-page .product-card h3 {
+    font-size: 17px;
+  }
+
+  .collection-page .product-label {
+    top: 8px;
+    left: 8px;
+    padding: 7px 9px;
+    font-size: 8px;
+  }
+}
+
+@media (max-width: 420px) {
+  .collection-page .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ASIORA Luxury Homepage */
+
+.asiora-home {
+  background: #f8f3eb;
+  color: #242018;
+}
+
+.home-hero {
+  min-height: 470px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  background: #35251b;
+  color: #fffaf1;
+  overflow: hidden;
+}
+
+.home-hero-image {
+  min-height: 470px;
+  overflow: hidden;
+}
+
+.home-hero-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 470px;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.home-hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 55px clamp(28px, 6vw, 90px);
+  background: linear-gradient(120deg, #493323, #241a14);
+}
+
+.home-eyebrow {
+  color: #b18b52;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.home-hero-content h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: 1.25;
+  font-weight: 400;
+  margin: 0 0 18px;
+}
+
+.home-hero-description {
+  color: #e4d8c8;
+  font-size: 15px;
+  line-height: 2;
+  max-width: 430px;
+}
+
+.home-gold-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 26px;
+  padding: 14px 25px;
+  background: #dfc18d;
+  color: #241a14;
+  text-decoration: none;
+  border-radius: 3px;
+  transition: background 0.25s ease;
+}
+
+.home-gold-button:hover {
+  background: #f0d7aa;
+}
+
+.home-hero-note {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 45px;
+  color: #d8c4a4;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.home-categories,
+.home-featured {
+  padding: 65px 5% 55px;
+}
+
+.home-section-heading {
+  text-align: center;
+  margin: 0 auto 36px;
+}
+
+.home-section-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 400;
+  margin: 0 0 12px;
+}
+
+.home-section-heading > p:last-child {
+  color: #83796d;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.home-category-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.home-category-card {
+  text-align: center;
+  color: inherit;
+  text-decoration: none;
+  min-width: 0;
+}
+
+.home-category-image {
+  aspect-ratio: 0.82;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #e9dfd1;
+}
+
+.home-category-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.home-category-card:hover img {
+  transform: scale(1.06);
+}
+
+.home-category-card h3 {
+  font-size: 17px;
+  font-weight: 500;
+  margin: 13px 0 5px;
+}
+
+.home-category-arrow {
+  color: #9c7846;
+  font-size: 20px;
+}
+
+.home-benefits {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+  padding: 30px 5%;
+  background: #f1e9dd;
+  border-top: 1px solid #e9dfd1;
+  border-bottom: 1px solid #e9dfd1;
+}
+
+.home-benefit {
+  text-align: center;
+}
+
+.home-benefit-icon {
+  display: block;
+  color: #a77c43;
+  font-size: 32px;
+  margin-bottom: 9px;
+}
+
+.home-benefit h3 {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 7px;
+}
+
+.home-benefit p {
+  color: #82776b;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.home-product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.home-product-card {
+  display: block;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.home-product-image {
+  position: relative;
+  aspect-ratio: 1.2;
+  overflow: hidden;
+  border-radius: 9px;
+  background: #e9dfd1;
+}
+
+.home-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.home-product-card:hover img {
+  transform: scale(1.05);
+}
+
+.home-product-image span {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #ead4ae;
+  color: #493323;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.home-product-category {
+  color: #a1845b;
+  font-size: 11px;
+  margin: 13px 0 6px;
+}
+
+.home-product-card h3 {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-weight: 400;
+  margin: 0 0 8px;
+}
+
+.home-product-price {
+  font-size: 14px;
+  margin: 0;
+}
+
+.home-all-products {
+  text-align: center;
+  margin-top: 35px;
+}
+
+.home-dark-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 25px;
+  border-radius: 4px;
+  background: #211b15;
+  color: #fff8ed;
+  text-decoration: none;
+  font-size: 13px;
+  transition: background 0.25s ease;
+}
+
+.home-dark-button:hover {
+  background: #60452d;
+}
+
+.home-brand-story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  margin: 10px 5% 55px;
+  background: #eee2d3;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.home-story-image {
+  min-height: 300px;
+}
+
+.home-story-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  object-fit: cover;
+}
+
+.home-story-content {
+  padding: 35px;
+}
+
+.home-story-content h2 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.home-story-content > p:not(.home-eyebrow) {
+  color: #776b5e;
+  line-height: 2;
+  font-size: 14px;
+}
+
+.home-story-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: #8c6637;
+  text-decoration: none;
+}
+
+.home-footer {
+  text-align: center;
+  padding: 40px 20px;
+  background: #211b15;
+  color: #f8f1e7;
+}
+
+.home-footer-logo {
+  color: #e1c18b;
+  font-family: Georgia, serif;
+  font-size: 32px;
+  letter-spacing: 7px;
+  text-decoration: none;
+}
+
+.home-footer > p {
+  color: #c9bba8;
+  font-size: 13px;
+}
+
+.home-footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 25px 0;
+}
+
+.home-footer-links a {
+  color: #eee2d3;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.home-footer small {
+  color: #a99a86;
+  font-size: 11px;
+}
+
+/* Responsive */
+@media (max-width: 760px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .home-hero-image {
+    min-height: 300px;
+    max-height: 360px;
+  }
+
+  .home-hero-image img {
+    min-height: 300px;
+    max-height: 360px;
+  }
+
+  .home-hero-content {
+    padding: 35px 25px;
+  }
+
+  .home-hero-note {
+    margin-top: 25px;
+  }
+
+  .home-categories,
+  .home-featured {
+    padding: 45px 16px;
+  }
+
+  .home-category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 12px;
+  }
+
+  .home-category-card:last-child {
+    grid-column: 1 / -1;
+    width: calc(50% - 6px);
+    justify-self: center;
+  }
+
+  .home-benefits {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 12px;
+  }
+
+  .home-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 13px;
+  }
+
+  .home-brand-story {
+    grid-template-columns: 1fr;
+    margin: 5px 16px 35px;
+  }
+
+  .home-story-image,
+  .home-story-image img {
+    min-height: 230px;
+    max-height: 280px;
+  }
+
+  .home-story-content {
+    padding: 25px;
+  }
+
+  .home-story-content h2 {
+    font-size: 28px;
+  }
+}
+/* ASIORA - Soft Rose Beige Hero */
+
+.home-hero-content {
+  background: linear-gradient(
+    135deg,
+    #ead8d2 0%,
+    #e5cec5 55%,
+    #dfc3ba 100%
+  ) !important;
+
+  color: #49352f !important;
+}
+
+.home-hero-content h1 {
+  color: #49352f !important;
+}
+
+.home-hero-content .home-eyebrow {
+  color: #98715e !important;
+}
+
+.home-hero-description {
+  color: #725b52 !important;
+}
+
+.home-hero-note {
+  color: #76594e !important;
+}
+
+.home-gold-button {
+  background: #b68b70 !important;
+  color: #fffaf5 !important;
+  border: 1px solid #b68b70;
+}
+
+.home-gold-button:hover {
+  background: #98705d !important;
+}
+/* ASIORA Product Detail Layout */
+
+.product-detail-container {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: start;
+  gap: 64px;
+  max-width: 1250px;
+  margin: 65px auto;
+  padding: 0 35px;
+}
+
+.product-detail-image {
+  width: 100%;
+  max-width: 620px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #f5eee6;
+}
+
+.product-detail-image img {
+  display: block;
+  width: 100%;
+  height: 560px;
+  object-fit: contain;
+}
+
+.product-detail-info {
+  padding: 15px 0;
+}
+
+@media (max-width: 768px) {
+  .product-detail-container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin: 30px auto;
+    padding: 0 18px;
+  }
+
+  .product-detail-image img {
+    height: 360px;
+  }
+}
+
+
+/* ASIORA Luxury Product Details */
+
+.product-detail-category {
+  color: #9b8060;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+.product-detail-info h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 3.5vw, 48px);
+  font-weight: 400;
+  line-height: 1.2;
+  color: #26221d;
+  margin: 0 0 20px;
+}
+
+.product-detail-price {
+  font-size: 21px;
+  color: #8d7048;
+  margin: 0 0 24px;
+}
+
+.product-detail-description {
+  color: #777067;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+
+.product-detail-option {
+  margin: 25px 0;
+}
+
+.product-detail-option h3,
+.product-quantity > span:first-child {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.product-color-options {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.product-color-options button {
+  min-width: 105px;
+  padding: 12px 20px;
+  border: 1px solid #d8cbb9;
+  background: transparent;
+  color: #39332b;
+  cursor: pointer;
+  transition: all .2s ease;
+}
+
+.product-color-options button.selected {
+  border-color: #9b7846;
+  background: #eee5d8;
+  color: #76552d;
+}
+
+.product-stock {
+  color: #96774c;
+  font-size: 13px;
+  margin: 18px 0;
+}
+
+.product-quantity {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.product-quantity button {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #d8cbb9;
+  background: transparent;
+  cursor: pointer;
+}
+
+.product-quantity button:disabled {
+  opacity: .35;
+  cursor: not-allowed;
+}
+
+.product-add-to-cart {
+  width: 100%;
+  padding: 17px 24px;
+  background: #211d18;
+  color: #fffaf1;
+  border: 1px solid #211d18;
+  font-size: 14px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all .25s ease;
+}
+
+.product-add-to-cart:hover:not(:disabled) {
+  background: #9b7846;
+  border-color: #9b7846;
+}
+
+.product-add-to-cart:disabled {
+  background: #c9c1b6;
+  border-color: #c9c1b6;
+  cursor: not-allowed;
+}
+
+.product-detail-benefits {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #e6ded3;
+  color: #777067;
+  font-size: 13px;
+  line-height: 2;
+}
+
+@media (max-width: 768px) {
+  .product-detail-info h1 {
+    font-size: 34px;
+  }
+}
+
+/* ASIORA Shopping Cart */
+
+.cart-page {
+  min-height: 70vh;
+  background: #f8f5ef;
+  padding: 75px 24px 100px;
+  color: #29251f;
+}
+
+.cart-container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.cart-eyebrow {
+  color: #a18762;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.cart-container > h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 5vw, 54px);
+  font-weight: 400;
+  margin-bottom: 45px;
+}
+
+.cart-empty {
+  background: #fffdf9;
+  border: 1px solid #e8dfd2;
+  padding: 65px 25px;
+  text-align: center;
+}
+
+.cart-empty p {
+  color: #777067;
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+.cart-empty a {
+  display: inline-block;
+  background: #211d18;
+  color: #fffaf1;
+  padding: 15px 32px;
+  text-decoration: none;
+  transition: background .2s ease;
+}
+
+.cart-empty a:hover {
+  background: #9b7846;
+}
+
+.cart-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(280px, .8fr);
+  gap: 55px;
+  align-items: start;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 125px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 25px;
+  padding: 25px 0;
+  border-bottom: 1px solid #e5ddd1;
+}
+
+.cart-item:first-child {
+  border-top: 1px solid #e5ddd1;
+}
+
+.cart-item > img {
+  width: 125px;
+  height: 135px;
+  object-fit: cover;
+  background: #efe7dc;
+}
+
+.cart-item-info h2 {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.cart-item-info p {
+  color: #81786c;
+  font-size: 13px;
+  margin: 6px 0;
+}
+
+.cart-item-info button {
+  border: none;
+  background: transparent;
+  color: #9b7846;
+  padding: 0;
+  margin-top: 12px;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 13px;
+}
+
+.cart-item > strong {
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.cart-summary {
+  background: #fffdf9;
+  border: 1px solid #e8dfd2;
+  padding: 30px;
+}
+
+.cart-summary h2 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 400;
+  margin-bottom: 28px;
+}
+
+.cart-summary > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 15px 0;
+  font-size: 14px;
+}
+
+.cart-total {
+  border-top: 1px solid #e5ddd1;
+  margin-top: 10px;
+  padding-top: 22px !important;
+  font-size: 17px !important;
+}
+
+.cart-summary > p {
+  color: #81786c;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 15px 0 25px;
+}
+
+.cart-summary > button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  background: #c9c1b6;
+  color: white;
+  cursor: not-allowed;
+}
+
+.cart-error {
+  color: #a33;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .cart-page {
+    padding: 45px 18px 70px;
+  }
+
+  .cart-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .cart-item {
+    grid-template-columns: 90px minmax(0, 1fr);
+    gap: 15px;
+  }
+
+  .cart-item > img {
+    width: 90px;
+    height: 110px;
+  }
+
+  .cart-item > strong {
+    grid-column: 2;
+  }
+
+  .cart-summary {
+    padding: 24px;
+  }
+}
+
+/* ASIORA Premium Empty Cart */
+
+.cart-page {
+  min-height: 75vh;
+  padding: 65px 24px 100px;
+  background: #f8f6f1;
+}
+
+.cart-container {
+  max-width: 1160px;
+}
+
+.cart-eyebrow {
+  font-size: 10px;
+  letter-spacing: 3.5px;
+  color: #a18a69;
+  text-transform: uppercase;
+}
+
+.cart-container > h1 {
+  font-size: clamp(38px, 5vw, 58px);
+  letter-spacing: -1.5px;
+  margin-bottom: 38px;
+}
+
+.cart-empty {
+  max-width: 100%;
+  min-height: 440px;
+  padding: 65px 25px 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: #fffefa;
+  border: 1px solid #e9e2d7;
+  position: relative;
+}
+
+.cart-empty-icon {
+  width: 76px;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #d8c8ad;
+  border-radius: 50%;
+  color: #a18762;
+  margin-bottom: 25px;
+}
+
+.cart-empty-icon svg {
+  width: 42px;
+  height: 42px;
+}
+
+.cart-empty-kicker {
+  color: #a18762;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.cart-empty h2 {
+  max-width: 520px;
+  font-family: Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(25px, 3vw, 34px);
+  line-height: 1.35;
+  color: #29251f;
+  margin-bottom: 12px;
+}
+
+.cart-empty-description {
+  max-width: 440px;
+  color: #81796f;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 27px;
+}
+
+.cart-continue-button {
+  min-width: 245px;
+  min-height: 54px;
+  padding: 15px 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  background: #211d18;
+  border: 1px solid #211d18;
+  color: #fffaf1;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: .5px;
+  transition: background .25s ease, border-color .25s ease;
+}
+
+.cart-continue-button:hover {
+  background: #96764d;
+  border-color: #96764d;
+}
+
+.cart-continue-button span {
+  font-size: 19px;
+}
+
+.cart-empty-benefits {
+  width: min(100%, 720px);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  border-top: 1px solid #eee8df;
+  margin-top: 55px;
+  padding-top: 25px;
+}
+
+.cart-empty-benefits > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.cart-empty-benefits span {
+  color: #a18762;
+  font-size: 22px;
+}
+
+.cart-empty-benefits p {
+  color: #777067;
+  font-size: 11px;
+  letter-spacing: .3px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .cart-page {
+    padding: 42px 16px 70px;
+  }
+
+  .cart-empty {
+    min-height: 420px;
+    padding: 45px 18px 25px;
+  }
+
+  .cart-empty-benefits {
+    gap: 8px;
+    margin-top: 40px;
+  }
+
+  .cart-empty-benefits p {
+    font-size: 10px;
+  }
+}
+
+/* ASIORA Header Shopping Bag */
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.header-cart-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #806b4d;
+  text-decoration: none;
+  width: 30px;
+  height: 34px;
+  margin-right: 5px;
+  transition: color .2s ease;
+}
+
+.header-cart-link:hover {
+  color: #b08a50;
+}
+
+.header-cart-count {
+  position: absolute;
+  top: -5px;
+  right: -9px;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 4px;
+  border-radius: 20px;
+  background: #a68a60;
+  color: white;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  .header-actions {
+    gap: 13px;
+  }
+
+  .header-cart-link {
+    margin-right: 2px;
+  }
+}
+/* CHECKOUT PAGE */
+.checkout-page {
+  min-height: 75vh;
+  background: #f8f5f0;
+  padding: 70px 24px 100px;
+  color: #25211e;
+}
+
+.checkout-container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.checkout-eyebrow {
+  color: #a58a61;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.checkout-container > h1 {
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 400;
+  margin-bottom: 14px;
+}
+
+.checkout-intro {
+  text-align: center;
+  color: #817970;
+  font-size: 14px;
+  margin-bottom: 55px;
+}
+
+.checkout-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.8fr);
+  gap: 48px;
+  align-items: start;
+}
+
+.checkout-section,
+.checkout-summary {
+  background: #fff;
+  border: 1px solid #eae3d9;
+  padding: 30px;
+}
+
+.checkout-section {
+  margin-bottom: 24px;
+}
+
+.checkout-section h2,
+.checkout-summary h2 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 400;
+  margin: 0 0 25px;
+}
+
+.checkout-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.checkout-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.checkout-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.checkout-field label {
+  font-size: 12px;
+  color: #625a52;
+}
+
+.checkout-field input,
+.checkout-field select {
+  width: 100%;
+  min-height: 46px;
+  border: 1px solid #e5ded4;
+  background: #fff;
+  padding: 0 13px;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.checkout-field input:focus,
+.checkout-field select:focus {
+  border-color: #b49a70;
+}
+
+.checkout-payment-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #e5ded4;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+.checkout-payment-option input {
+  accent-color: #a58a61;
+}
+
+.checkout-payment-note,
+.checkout-summary-note,
+.checkout-secure-note {
+  color: #817970;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.checkout-summary {
+  position: sticky;
+  top: 30px;
+}
+
+.checkout-summary-note {
+  margin-bottom: 25px;
+}
+
+.checkout-secure-note {
+  border-top: 1px solid #eee8df;
+  padding-top: 18px;
+  margin-top: 20px;
+}
+
+.checkout-place-order {
+  width: 100%;
+  min-height: 50px;
+  margin-top: 25px;
+  background: #29231d;
+  color: #fff;
+  border: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.checkout-page [dir="rtl"] {
+  text-align: right;
+}
+
+@media (max-width: 760px) {
+  .checkout-page {
+    padding: 45px 16px 70px;
+  }
+
+  .checkout-form {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .checkout-section,
+  .checkout-summary {
+    padding: 22px 18px;
+  }
+
+  .checkout-summary {
+    position: static;
+  }
+
+  .checkout-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .checkout-field.full-width {
+    grid-column: auto;
+  }
+}
+
+/* ASIORA PREMIUM CHECKOUT */
+
+.checkout-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(300px, 0.85fr);
+  gap: 30px;
+  align-items: start;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.checkout-main {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  min-width: 0;
+}
+
+.checkout-card,
+.checkout-summary-inner {
+  background: #fff;
+  border: 1px solid #e9e1d6;
+  padding: 32px;
+}
+
+.checkout-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.checkout-step {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  border: 1px solid #c6ad83;
+  border-radius: 50%;
+  color: #a58a61;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.checkout-card-heading h2,
+.checkout-summary h2 {
+  margin: 0;
+  color: #29231d;
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.checkout-card-heading p {
+  margin: 6px 0 0;
+  color: #938a80;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.checkout-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 16px;
+}
+
+.checkout-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.checkout-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.checkout-field span {
+  color: #625a52;
+  font-size: 12px;
+}
+
+.checkout-field input,
+.checkout-field select {
+  box-sizing: border-box;
+  width: 100%;
+  height: 49px;
+  padding: 0 14px;
+  border: 1px solid #e5ded4;
+  border-radius: 2px;
+  background: #fdfcfb;
+  color: #29231d;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border-color .2s, background .2s;
+}
+
+.checkout-field input:focus,
+.checkout-field select:focus {
+  border-color: #b49a70;
+  background: #fff;
+}
+
+.checkout-field input::placeholder {
+  color: #b7afa5;
+}
+
+.checkout-payment-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.checkout-payment-option {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 72px;
+  padding: 14px 16px;
+  border: 1px solid #e9e1d6;
+  cursor: pointer;
+  transition: border-color .2s, background .2s;
+}
+
+.checkout-payment-option.selected {
+  border-color: #b49a70;
+  background: #fcfaf6;
+}
+
+.checkout-payment-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.payment-radio {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 17px;
+  border: 1px solid #b9afa2;
+  border-radius: 50%;
+}
+
+.checkout-payment-option.selected .payment-radio {
+  border: 5px solid #a58a61;
+}
+
+.payment-option-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.payment-option-content strong {
+  color: #38312a;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.payment-option-content small {
+  color: #938a80;
+  font-size: 11px;
+}
+
+.payment-symbol {
+  color: #a58a61;
+  font-family: Georgia, serif;
+  font-size: 24px;
+}
+
+.checkout-summary {
+  min-width: 0;
+}
+
+.checkout-summary-inner {
+  position: sticky;
+  top: 28px;
+  padding: 30px;
+}
+
+.checkout-summary-eyebrow {
+  display: block;
+  margin-bottom: 14px;
+  color: #a58a61;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+.checkout-summary h2 {
+  padding-bottom: 22px;
+  border-bottom: 1px solid #eee8df;
+}
+
+.checkout-summary-placeholder {
+  padding: 30px 0;
+  text-align: center;
+}
+
+.checkout-summary-icon {
+  display: block;
+  margin-bottom: 12px;
+  color: #b49a70;
+  font-size: 32px;
+}
+
+.checkout-summary-placeholder p {
+  color: #817970;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.checkout-secure {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0;
+  border-top: 1px solid #eee8df;
+  color: #817970;
+}
+
+.checkout-secure > span {
+  color: #a58a61;
+  font-size: 20px;
+}
+
+.checkout-secure p {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.checkout-place-order {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 52px;
+  margin-top: 18px;
+  padding: 0 18px;
+  border: none;
+  background: #29231d;
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: .5px;
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.checkout-coming-soon {
+  margin: 13px 0 0;
+  color: #938a80;
+  font-size: 10px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.checkout-form[dir="rtl"] .checkout-summary-placeholder {
+  text-align: center;
+}
+
+.checkout-form[dir="rtl"] .checkout-step {
+  letter-spacing: 0;
+}
+
+@media (max-width: 850px) {
+  .checkout-form {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .checkout-summary-inner {
+    position: static;
+  }
+}
+
+@media (max-width: 560px) {
+  .checkout-card,
+  .checkout-summary-inner {
+    padding: 22px 18px;
+  }
+
+  .checkout-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .checkout-field.full-width {
+    grid-column: auto;
+  }
+
+  .checkout-card-heading h2,
+  .checkout-summary h2 {
+    font-size: 21px;
+  }
+}
+
+.cart-country {
+  margin: 22px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.cart-country label {
+  color: #625a52;
+  font-size: 12px;
+}
+
+.cart-country select {
+  width: 100%;
+  height: 46px;
+  padding: 0 12px;
+  border: 1px solid #e5ded4;
+  background: #fdfcfb;
+  color: #29231d;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.cart-country select:focus {
+  border-color: #b49a70;
+}
+
+.cart-shipping-policy-note {
+  color: #938a80;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.checkout-order-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 22px 0;
+  border-bottom: 1px solid #eee8df;
+}
+
+.checkout-order-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.checkout-order-item img {
+  width: 58px;
+  height: 65px;
+  object-fit: cover;
+  background: #f7f2eb;
+}
+
+.checkout-order-item-info {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.checkout-order-item-info strong {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.checkout-order-item-info small {
+  color: #938a80;
+  font-size: 10px;
+}
+
+.checkout-order-item > strong {
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.checkout-price-row,
+.checkout-price-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  font-size: 12px;
+}
+
+.checkout-price-row strong,
+.checkout-price-total strong {
+  white-space: nowrap;
+}
+
+.checkout-price-total {
+  margin-top: 8px;
+  padding-top: 18px;
+  border-top: 1px solid #e9e1d6;
+  font-size: 15px;
+}
+
+.checkout-free-shipping-note {
+  color: #a58a61;
+  font-size: 11px;
+  line-height: 1.8;
+  margin: 12px 0;
+}
+
+.checkout-summary-placeholder a {
+  display: inline-block;
+  margin-top: 12px;
+  color: #a58a61;
+  font-size: 12px;
+}

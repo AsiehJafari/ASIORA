@@ -6,8 +6,9 @@ import {getMessages, setRequestLocale} from 'next-intl/server';
 import {hasLocale} from 'next-intl';
 import {notFound} from 'next/navigation';
 import {routing} from '@/i18n/routing';
+import SiteHeader from './components/SiteHeader';
 import '../globals.css';
-
+import { Suspense } from 'react';
 const geistSans = Geist({
   variable: '--font-geist-sans',
   subsets: ['latin']
@@ -56,6 +57,9 @@ export default async function LocaleLayout({
     >
       <body className="min-h-full flex flex-col">
         <NextIntlClientProvider messages={messages}>
+         <Suspense fallback={null}>
+  <SiteHeader />
+</Suspense>
           {children}
         </NextIntlClientProvider>
       </body>
